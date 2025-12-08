@@ -7,8 +7,8 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    steps:
 
+    steps:
       - name: Checkout repository
         uses: actions/checkout@v3
 
@@ -29,3 +29,4 @@ jobs:
         uses: quarto-dev/quarto-actions/publish@v2
         with:
           target: gh-pages
+          create-branch: true
